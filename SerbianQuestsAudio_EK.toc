@@ -6,7 +6,7 @@
 ## Author: SerbianQuests contributors
 ## Dependencies: SerbianQuests
 ## Category: Translations
-## X-Curse-Project-ID: TODO
+## X-Curse-Project-ID: 1866140
 ## X-License: Narration generated with Google Gemini TTS from the SerbianQuests translation.
 
 Manifest.lua
