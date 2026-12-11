@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.2
+- **Fix: clips were cut short in game.** Since the last update WoW stopped every clip about
+  three quarters of the way through, so the last sentence or words were missing (the files
+  themselves were complete). All clips are re-encoded in a format WoW plays to the end.
+
 ## v1.0.1
 - Voice-over for 7 WoW: Forever quests in Stranglethorn (needs Serbian Quests v0.10.3): I Know a
   Guy, We've Been Robbed!, Not My Circus, Death to the Executioner, Step Two: More Rock, Bring Me
