@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.3
+- **New narrator voice** for the quests that start or end at an object or item (posters, notes,
+  cauldrons, chests) and for a few animals and spirits. The old one was quiet and often close to a
+  whisper; the new one is a hearty storyteller, as loud as the NPCs.
+
 ## v1.0.2
 - **Fix: clips were cut short in game.** Since the last update WoW stopped every clip about
   three quarters of the way through, so the last sentence or words were missing (the files
