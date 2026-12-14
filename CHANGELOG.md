@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.4
+- I Know a Guy: Friz Frazzlespark now has a female goblin voice.
+
 ## v1.0.3
 - **New narrator voice** for the quests that start or end at an object or item (posters, notes,
   cauldrons, chests) and for a few animals and spirits. The old one was quiet and often close to a
